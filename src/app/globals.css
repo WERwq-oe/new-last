@@ -3,24 +3,27 @@
 @tailwind utilities;
 
 :root {
-  /* Nano Banana Pro Theme - Deep Space & Neon */
+  /* BioGen Pro Theme - Deep Space & Neon */
   --background: #050505;
   --foreground: #ffffff;
-  
-  --primary: #FFE135; /* Banana Yellow */
+
+  --primary: #FFE135;
+  /* Banana Yellow */
   --primary-glow: rgba(255, 225, 53, 0.5);
-  
+
   --accent-purple: #bd34fe;
   --accent-blue: #4121f8;
   --accent-pink: #ff3399;
-  
+
   --glass-bg: rgba(255, 255, 255, 0.03);
   --glass-border: rgba(255, 255, 255, 0.08);
-  --glass-blur: 12px;
+  --glass-blur: 16px;
 
   --font-sans: 'Inter', sans-serif;
-  
-  --ease-out-expo: cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -35,8 +38,9 @@ body {
 .glass-panel {
   background: var(--glass-bg);
   backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
   border: 1px solid var(--glass-border);
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
 }
 
 .neon-text {
@@ -47,15 +51,42 @@ body {
   background: linear-gradient(to right, var(--primary), #fff);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 /* Animations */
 @keyframes float {
-  0% { transform: translateY(0px); }
-  50% { transform: translateY(-10px); }
-  100% { transform: translateY(0px); }
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
 }
 
 .animate-float {
   animation: float 6s ease-in-out infinite;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
 }

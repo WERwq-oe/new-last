@@ -8,8 +8,8 @@ export default function Footer() {
                 </div>
 
                 <div className="flex gap-8 text-sm text-gray-400">
-                    <a href="#" className="hover:text-primary transition-colors">Privacy</a>
-                    <a href="#" className="hover:text-primary transition-colors">Terms</a>
+                    <a href="/privacy" className="hover:text-primary transition-colors">Privacy</a>
+                    <a href="/terms" className="hover:text-primary transition-colors">Terms</a>
                     <a href="#" className="hover:text-primary transition-colors">Twitter</a>
                     <a href="#" className="hover:text-primary transition-colors">Instagram</a>
                 </div>

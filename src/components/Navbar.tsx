@@ -15,15 +15,15 @@ export default function Navbar() {
             <div className="glass-panel rounded-full px-6 py-3 flex items-center gap-8">
                 <Link href="/" className="flex items-center gap-2 group">
                     <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-black">
-                        <Sparkles size={18} className="group-hover:rotate-180 transition-transform duration-500" />
+                        <Sparkles className="w-5 h-5" />
                     </div>
-                    <span className="font-bold text-lg tracking-tight">BioGen <span className="text-primary">Pro</span></span>
+                    <span className="text-lg font-semibold text-white">BioGen Pro</span>
                 </Link>
 
                 <div className="hidden md:flex items-center gap-6 text-sm font-medium text-gray-300">
-                    <Link href="#features" className="hover:text-white transition-colors">Features</Link>
-                    <Link href="#templates" className="hover:text-white transition-colors">Templates</Link>
-                    <Link href="#pricing" className="hover:text-white transition-colors">Pricing</Link>
+                    <Link href="/#features" className="hover:text-white transition-colors">Features</Link>
+                    <Link href="/templates" className="hover:text-white transition-colors">Templates</Link>
+                    <Link href="/pricing" className="hover:text-white transition-colors">Pricing</Link>
                 </div>
 
                 <button className="bg-white/10 hover:bg-white/20 text-white px-5 py-2 rounded-full text-sm font-medium transition-all hover:scale-105 active:scale-95 border border-white/5">
