@@ -31,7 +31,7 @@ export default function Hero() {
                 </h1>
 
                 <p className="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed">
-                    Nano Banana Pro uses advanced AI to generate the perfect social media bio.
+                    BioGen Pro uses advanced AI to generate the perfect social media bio.
                     Stand out with professional, creative, and unique profiles in seconds.
                 </p>
 

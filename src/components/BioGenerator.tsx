@@ -17,7 +17,7 @@ export default function BioGenerator() {
         setLoading(true);
         // Simulate AI delay
         setTimeout(() => {
-            setGeneratedBio(`🚀 Transforming ideas into reality | ${selectedTone} Enthusiast | Building the future with Nano Banana Pro ✨`);
+            setGeneratedBio(`🚀 Transforming ideas into reality | ${selectedTone} Enthusiast | Building the future with BioGen Pro ✨`);
             setLoading(false);
         }, 2000);
     };

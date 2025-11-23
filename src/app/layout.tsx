@@ -6,8 +6,8 @@ import clsx from "clsx";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Nano Banana Pro | AI Bio Generator",
-  description: "Create the perfect social media bio with AI. Powered by Nano Banana Pro.",
+  title: "BioGen Pro | AI Bio Generator",
+  description: "Create the perfect social media bio with AI. Powered by BioGen Pro.",
 };
 
 export default function RootLayout({

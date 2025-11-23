@@ -3,7 +3,7 @@ export default function Footer() {
         <footer className="py-12 px-4 border-t border-white/5 bg-black/50 backdrop-blur-xl mt-auto">
             <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
                 <div className="text-center md:text-left">
-                    <h3 className="text-xl font-bold mb-2">Nano Banana <span className="text-primary">Pro</span></h3>
+                    <h3 className="text-xl font-bold mb-2">BioGen <span className="text-primary">Pro</span></h3>
                     <p className="text-gray-500 text-sm">Crafting digital identities with AI.</p>
                 </div>
 
@@ -15,7 +15,7 @@ export default function Footer() {
                 </div>
 
                 <div className="text-gray-600 text-sm">
-                    © 2024 Nano Banana Pro. All rights reserved.
+                    © 2024 BioGen Pro. All rights reserved.
                 </div>
             </div>
         </footer>

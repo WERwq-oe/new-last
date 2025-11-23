@@ -17,7 +17,7 @@ export default function Navbar() {
                     <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-black">
                         <Sparkles size={18} className="group-hover:rotate-180 transition-transform duration-500" />
                     </div>
-                    <span className="font-bold text-lg tracking-tight">Nano Banana <span className="text-primary">Pro</span></span>
+                    <span className="font-bold text-lg tracking-tight">BioGen <span className="text-primary">Pro</span></span>
                 </Link>
 
                 <div className="hidden md:flex items-center gap-6 text-sm font-medium text-gray-300">
